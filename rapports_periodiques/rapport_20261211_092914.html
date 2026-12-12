@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Rapport périodique</title>
+<style>body{font-family:sans-serif;max-width:1000px;margin:30px auto;padding:0 12px}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:6px;text-align:left;font-size:14px}
+th{background:#eee}.etat{border-left:8px solid #ef6c00;padding:10px 16px;background:#fafafa}</style></head><body>
+<h1>Rapport périodique : monitoring du classificateur iBean</h1>
+<p>Généré le 2026-12-11T09:29:14</p>
+<div class="etat"><h2 style="margin:0;color:#ef6c00">État : AVERTISSEMENT</h2>
+<p>Lot évalué : <b>lumiere_0.7</b> | distance D des embeddings : 0.2 |
+exactitude : 0.867 (référence 0.875)</p>
+<p>Cause probable : changement d&#x27;éclairage<br>Colonnes en alerte : luminosite, contraste, nettete, pca_3, pca_4</p>
+<p><a href="../rapports/periodique_20261211_092914_lumiere_0.7.html">Rapport détaillé Evidently (tests par colonne)</a></p></div>
+<h2>Historique des 15 dernières exécutions</h2>
+<table><tr><th>Date</th><th>Lot</th><th>D</th><th>Exactitude</th><th>Alerte data</th><th>Alerte perf.</th><th>Final</th><th>Cause</th></tr><tr><td>2026-12-11T09:29:14</td><td>lumiere_0.7</td><td>0.2</td><td>0.867</td><td>AVERTISSEMENT</td><td>OK</td><td style='color:#ef6c00;font-weight:bold'>AVERTISSEMENT</td><td>changement d&#x27;éclairage</td></tr><tr><td>2026-12-11T09:29:08</td><td>aucune_0</td><td>0.11</td><td>0.875</td><td>OK</td><td>OK</td><td style='color:#2e7d32;font-weight:bold'>OK</td><td>contenu des images (embeddings)</td></tr></table>
+<p style="color:#666;font-size:13px">Seuils : colonne &gt; 0.3, D &gt; 0.3 (avertissement) ou 0.8 (critique),
+chute d'exactitude &gt; 0.06 ou 0.15. Les lots sont simulés pour la démonstration.</p></body></html>

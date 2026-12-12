@@ -1,0 +1,10 @@
+date,lot,D,exactitude,alerte_data,alerte_perf,final,colonnes,cause,rapport
+2026-12-11T09:29:08,aucune_0,0.11,0.875,OK,OK,OK,aucune,contenu des images (embeddings),periodique_20261211_092908_aucune_0
+2026-12-11T09:29:14,lumiere_0.7,0.2,0.867,AVERTISSEMENT,OK,AVERTISSEMENT,"luminosite, contraste, nettete, pca_3, pca_4",changement d'éclairage,periodique_20261211_092914_lumiere_0.7
+2026-12-11T09:29:20,bruit_10,0.25,0.812,AVERTISSEMENT,AVERTISSEMENT,AVERTISSEMENT,"nettete, pca_1, pca_3",flou ou bruit sur les images,periodique_20261211_092920_bruit_10
+2026-12-11T09:32:08,lumiere_0.5,0.39,0.836,AVERTISSEMENT,OK,AVERTISSEMENT,"luminosite, contraste, nettete, pca_3, pca_4",changement d'éclairage,periodique_20261211_093208_lumiere_0.5
+2026-12-11T09:33:07,lumiere_0.3,0.7,0.805,AVERTISSEMENT,AVERTISSEMENT,AVERTISSEMENT,"luminosite, contraste, nettete, pca_0, pca_2, pca_3, pca_4",changement d'éclairage,periodique_20261211_093307_lumiere_0.3
+2026-12-11T09:34:07,flou_2,0.93,0.688,CRITIQUE,CRITIQUE,CRITIQUE,"contraste, nettete, pca_0, pca_1, pca_2, pca_3, pca_4",flou ou bruit sur les images,periodique_20261211_093407_flou_2
+2026-12-11T09:35:05,bruit_25,0.93,0.438,CRITIQUE,CRITIQUE,CRITIQUE,"nettete, pca_0, pca_1, pca_3, pca_4",flou ou bruit sur les images,periodique_20261211_093505_bruit_25
+2026-12-11T09:36:05,flou_4,1.25,0.617,CRITIQUE,CRITIQUE,CRITIQUE,"contraste, nettete, pca_0, pca_1, pca_2, pca_3, pca_4",flou ou bruit sur les images,periodique_20261211_093605_flou_4
+2026-12-11T09:37:05,flou_8,1.49,0.438,CRITIQUE,CRITIQUE,CRITIQUE,"contraste, nettete, pca_0, pca_1, pca_2, pca_3, pca_4",flou ou bruit sur les images,periodique_20261211_093705_flou_8

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+embeddings.npy
+clf.joblib
+pca.joblib
+*.log
+/*.html
+/*.json
+/alertes.csv
+/courbe.csv
+/rapports/
+/workspace/
